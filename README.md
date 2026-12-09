@@ -1,2 +1,2 @@
 # weryfikator
-Weryfikator - Qwen (8.12.26)
+Weryfikator Info - Qwen (8.12.26)
